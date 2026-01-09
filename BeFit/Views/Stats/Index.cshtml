@@ -1,0 +1,23 @@
+﻿@model IEnumerable<BeFit.DTOs.FourWeekDataDTO>;
+@*
+    For more information on enabling MVC for empty projects, visit https://go.microsoft.com/fwlink/?LinkID=397860
+*@
+@{
+}
+
+<table style="border-collapse: collapse">
+    <tr>
+        <th>Exercise name</th>
+        <th>Repeat count</th>
+    </tr>
+    @foreach(var item in Model)
+    {
+        <tr>
+            <td>@item.ExerciseName</td>
+          
+            <td>@item.ExerciseCount</td>
+          
+        </tr>
+    }
+    
+</table>
